@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+xgboost  # If your model needs it
+catboost  # If your model needs it
+setuptools  # This is required to fix the error
